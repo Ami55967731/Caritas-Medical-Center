@@ -7,7 +7,6 @@ exclude = '''
     \.git
   | \.venv
   | venv
-  | migrations
   | staticfiles
   | media
 )/
